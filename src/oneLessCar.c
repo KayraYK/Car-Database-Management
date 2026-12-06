@@ -1,11 +1,12 @@
-#include "headerA3.h" 
+#include "car_database.h" 
 #include <stdio.h>    
 
 // Function to remove a specific car from the linked list
 void oneLessCar(struct car **headLL, int whichOne) {
-    // If the list is empty, there's nothing to remove, so return immediately
-    if (*headLL == NULL) {
-        return; 
+    // If the list is empty or position is invalid, return immediately
+    if (*headLL == NULL || whichOne < 1) {
+        printf("Invalid position. Please enter a position within the range.\n");
+        return;
     }
 
     // If the first car is to be removed

@@ -1,7 +1,10 @@
-#include "headerA3.h" 
+#include "car_database.h" 
 
 // Function to sort a list of cars by their carId in ascending order.
 void sortCarId (struct car ** headLL) {
+    if (headLL == NULL || *headLL == NULL || (*headLL)->nextCar == NULL) {
+        return;
+    }
     struct car *temp; // Temporary pointer to help with swapping cars.
     int isSorted = 0; // Flag to check if the list is sorted.
   

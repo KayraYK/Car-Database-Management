@@ -1,0 +1,10 @@
+# Compiled object files and binaries
+*.o
+*.out
+*.exe
+bin/
+
+# OS / editor files
+.DS_Store
+*.swp
+*~
